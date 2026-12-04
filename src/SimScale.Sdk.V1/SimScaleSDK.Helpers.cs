@@ -124,13 +124,13 @@ public partial class SimScaleSDK
     }
 
     /// <summary>
-    /// Upload a file to data-repository and return its DataId.
+    /// Upload a file to data-repository using an upload session and return its DataId.
     /// </summary>
     /// <param name="filepath">Path to the file to upload.</param>
     /// <param name="projectId">Project where the data will be stored.</param>
     /// <param name="dataType">Workflow data type reference for the uploaded data.</param>
     /// <param name="contentType">Content type stored with the uploaded data.</param>
-    /// <param name="chunkSize">Maximum append size in bytes. Defaults to 2,000,000,000 bytes (2 GB), matching the direct upload limit.</param>
+    /// <param name="chunkSize">Maximum append size in bytes. Defaults to 2,000,000,000 bytes (2 GB).</param>
     public string UploadToDataRepository(
         string filepath,
         string projectId,

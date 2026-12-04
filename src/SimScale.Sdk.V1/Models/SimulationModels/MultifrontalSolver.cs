@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class MultifrontalSolver : OneOf_ModalSolverSolver, OneOf_SolidNumericsSolver
+public class MultifrontalSolver : OneOf_SolidNumericsSolver, OneOf_ModalSolverSolver
 {
     /// <summary>Schema name: MultifrontalSolver</summary>
     [JsonPropertyName("type")]

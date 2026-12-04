@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class OffPositionTolerance : OneOf_BondedContactPositionTolerance, OneOf_MarcBondedAndTouchingContactConnectionPositionTolerance, OneOf_SlidingContactPositionTolerance, OneOf_MarcBondedContactConnectionPositionTolerance
+public class OffPositionTolerance : OneOf_SlidingContactPositionTolerance, OneOf_MarcBondedContactConnectionPositionTolerance, OneOf_BondedContactPositionTolerance, OneOf_MarcBondedAndTouchingContactConnectionPositionTolerance
 {
     /// <summary>Schema name: OffPositionTolerance</summary>
     [JsonPropertyName("type")]

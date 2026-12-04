@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class ConstantContactAnglePFBC : OneOf_WallBCPhaseFraction, OneOf_CustomFluidBCPhaseFraction
+public class ConstantContactAnglePFBC : OneOf_CustomFluidBCPhaseFraction, OneOf_WallBCPhaseFraction
 {
     /// <summary>Schema name: ConstantContactAnglePFBC</summary>
     [JsonPropertyName("type")]

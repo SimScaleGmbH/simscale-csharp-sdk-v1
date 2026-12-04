@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class NoSlipVBC : OneOf_WallBCVelocity, OneOf_CustomFluidBCVelocity
+public class NoSlipVBC : OneOf_CustomFluidBCVelocity, OneOf_WallBCVelocity
 {
     /// <summary>Schema name: NoSlipVBC</summary>
     [JsonPropertyName("type")]

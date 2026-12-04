@@ -30,12 +30,15 @@ public class ExternalDataInfo : DataInfo
     [JsonPropertyName("dataType")]
     public string? DataType { get; set; }
 
+    /// <summary>Kind of data info.</summary>
     [JsonPropertyName("data_info_type")]
-    [JsonRequired]
-    public required string DataInfoType { get; set; }
+    public string? DataInfoType { get; set; }
 
     [JsonPropertyName("description")]
     public string? Description { get; set; }
+
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
 
     /// <summary>Identifies the origin of data creation: - `USER_UPLOAD`: data was uploaded or registered directly by a user through t...</summary>
     [JsonPropertyName("origin")]

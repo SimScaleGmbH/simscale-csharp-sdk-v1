@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class StationaryTimeDependency : OneOf_SimericsAnalysisTimeDependency, OneOf_IncompressibleTimeDependency, OneOf_CoupledConjugateHeatTransferTimeDependency, OneOf_HeatTransferTimeDependency, OneOf_TimeHarmonicMagneticsTimeDependency, OneOf_ThermalMechanicalTimeDependency, OneOf_ConjugateHeatTransferTimeDependency, OneOf_CompressibleTimeDependency, OneOf_ConvectiveHeatTransferTimeDependency, OneOf_EmbeddedBoundaryTimeDependency
+public class StationaryTimeDependency : OneOf_TimeHarmonicMagneticsTimeDependency, OneOf_ThermalMechanicalTimeDependency, OneOf_ConjugateHeatTransferTimeDependency, OneOf_CompressibleTimeDependency, OneOf_ConvectiveHeatTransferTimeDependency, OneOf_EmbeddedBoundaryTimeDependency, OneOf_SimericsAnalysisTimeDependency, OneOf_IncompressibleTimeDependency, OneOf_CoupledConjugateHeatTransferTimeDependency, OneOf_HeatTransferTimeDependency
 {
     /// <summary>Schema name: StationaryTimeDependency</summary>
     [JsonPropertyName("type")]

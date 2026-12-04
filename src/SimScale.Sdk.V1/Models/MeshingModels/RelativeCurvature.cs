@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.MeshingModels;
 
-public class RelativeCurvature : OneOf_SimmetrixLocalSizingRefinementCurvature, OneOf_ManualMeshSizingSimmetrixCurvature, OneOf_DistanceVolumeCustomSizingCurvature, OneOf_AutomaticMeshSizingSimmetrixCurvature, OneOf_CustomMeshSizingSimmetrixCurvature, OneOf_RegionRefinementWithLengthCurvature
+public class RelativeCurvature : OneOf_DistanceVolumeCustomSizingCurvature, OneOf_AutomaticMeshSizingSimmetrixCurvature, OneOf_CustomMeshSizingSimmetrixCurvature, OneOf_RegionRefinementWithLengthCurvature, OneOf_SimmetrixLocalSizingRefinementCurvature, OneOf_ManualMeshSizingSimmetrixCurvature
 {
     /// <summary>Schema name: RelativeCurvature</summary>
     [JsonPropertyName("type")]

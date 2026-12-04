@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class MUMPSSolver : OneOf_ModalSolverSolver, OneOf_SolidNumericsSolver
+public class MUMPSSolver : OneOf_SolidNumericsSolver, OneOf_ModalSolverSolver
 {
     /// <summary>Schema name: MUMPSSolver</summary>
     [JsonPropertyName("type")]

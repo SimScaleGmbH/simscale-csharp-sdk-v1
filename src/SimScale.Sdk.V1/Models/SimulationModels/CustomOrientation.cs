@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class CustomOrientation : OneOf_ConstAnIsoTransportOrientation, OneOf_FixedCoeffMediumOrientation, OneOf_DarcyForchheimerMediumOrientation, OneOf_DirectionalMaterialStructureOrientation
+public class CustomOrientation : OneOf_DarcyForchheimerMediumOrientation, OneOf_DirectionalMaterialStructureOrientation, OneOf_ConstAnIsoTransportOrientation, OneOf_FixedCoeffMediumOrientation
 {
     /// <summary>Schema name: CustomOrientation</summary>
     [JsonPropertyName("type")]

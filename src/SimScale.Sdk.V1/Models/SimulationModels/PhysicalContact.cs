@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class PhysicalContact : OneOf_DynamicAnalysisConnectionGroups, OneOf_StaticAnalysisConnectionGroups, OneOf_ThermalMechanicalConnectionGroups
+public class PhysicalContact : OneOf_ThermalMechanicalConnectionGroups, OneOf_DynamicAnalysisConnectionGroups, OneOf_StaticAnalysisConnectionGroups
 {
     /// <summary>Schema name: PhysicalContact</summary>
     [JsonPropertyName("type")]

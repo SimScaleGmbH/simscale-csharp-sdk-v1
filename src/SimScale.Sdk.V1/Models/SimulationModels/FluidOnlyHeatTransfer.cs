@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class FluidOnlyHeatTransfer : OneOf_FixedCoeffMediumPorousMediaHeatTransfer, OneOf_PowerLawMediumPorousMediaHeatTransfer, OneOf_PerforatedPlatePorousMediaHeatTransfer, OneOf_PressureLossCurvePorousMediaHeatTransfer, OneOf_DarcyForchheimerMediumPorousMediaHeatTransfer
+public class FluidOnlyHeatTransfer : OneOf_PressureLossCurvePorousMediaHeatTransfer, OneOf_DarcyForchheimerMediumPorousMediaHeatTransfer, OneOf_FixedCoeffMediumPorousMediaHeatTransfer, OneOf_PowerLawMediumPorousMediaHeatTransfer, OneOf_PerforatedPlatePorousMediaHeatTransfer
 {
     /// <summary>Schema name: FluidOnlyHeatTransfer</summary>
     [JsonPropertyName("type")]

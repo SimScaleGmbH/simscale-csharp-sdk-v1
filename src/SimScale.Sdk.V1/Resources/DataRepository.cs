@@ -121,7 +121,7 @@ public class DataRepository
         _client.RequestVoid(HttpMethod.Put, $"/data-repository/data/{SimScaleClient.PathSegment(dataId)}/domain-specific-metadata", body);
     }
 
-    /// <summary>Upload a new data object.</summary>
+    /// <summary>Upload a new data object. Direct uploads support up to 1 MiB. Use an upload session for larger files.</summary>
     public string UploadData(
         Stream content,
         string? dataType = null,

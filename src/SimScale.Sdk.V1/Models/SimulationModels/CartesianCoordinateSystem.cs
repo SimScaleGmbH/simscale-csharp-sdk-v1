@@ -5,7 +5,7 @@ using SimScale.Sdk.V1.Models;
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
 /// <summary>Cartesian — Defines positions using three mutually perpendicular axes derived from an Origin, a first direction vector e1 (local x-axis), and a second direction vector e2 (local y-axis). The third axis (z) is computed automatically as the cross product of e1 and e2. Best suited for:Rectangular or box-shaped geometriesLinear motion or straight boundariesSetups where dimensions are naturally expressed as width, height, and depth</summary>
-public class CartesianCoordinateSystem : OneOf_DynamicAnalysisLocalCoordinateSystems, OneOf_FrequencyAnalysisLocalCoordinateSystems, OneOf_StaticAnalysisLocalCoordinateSystems, OneOf_HeatTransferLocalCoordinateSystems, OneOf_ElectromagneticAnalysisLocalCoordinateSystems, OneOf_MarcAnalysisLocalCoordinateSystems, OneOf_ThermalMechanicalLocalCoordinateSystems, OneOf_HarmonicAnalysisLocalCoordinateSystems
+public class CartesianCoordinateSystem : OneOf_MarcAnalysisLocalCoordinateSystems, OneOf_ThermalMechanicalLocalCoordinateSystems, OneOf_HarmonicAnalysisLocalCoordinateSystems, OneOf_DynamicAnalysisLocalCoordinateSystems, OneOf_FrequencyAnalysisLocalCoordinateSystems, OneOf_StaticAnalysisLocalCoordinateSystems, OneOf_HeatTransferLocalCoordinateSystems, OneOf_ElectromagneticAnalysisLocalCoordinateSystems
 {
     /// <summary>Cartesian — Defines positions using three mutually perpendicular axes derived from an Origin, a first direction vecto...</summary>
     [JsonPropertyName("type")]

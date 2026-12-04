@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class OffThermalContact : OneOf_MarcBondedAndTouchingContactConnectionThermalContact, OneOf_MarcBondedContactConnectionThermalContact, OneOf_MarcTouchingContactConnectionThermalContact
+public class OffThermalContact : OneOf_MarcBondedContactConnectionThermalContact, OneOf_MarcTouchingContactConnectionThermalContact, OneOf_MarcBondedAndTouchingContactConnectionThermalContact
 {
     /// <summary>Schema name: OffThermalContact</summary>
     [JsonPropertyName("type")]

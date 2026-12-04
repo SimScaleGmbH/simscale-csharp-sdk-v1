@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.MeshingModels;
 
-public class AutomaticMeshSizingSimmetrix : OneOf_SimmetrixMeshingFluidSizing, OneOf_InsideVolumeCustomSizingSizing, OneOf_SimmetrixMeshingSolidSizing, OneOf_SurfaceCustomSizingSizing, OneOf_SimmetrixMeshingElectromagneticsSizing
+public class AutomaticMeshSizingSimmetrix : OneOf_InsideVolumeCustomSizingSizing, OneOf_SimmetrixMeshingSolidSizing, OneOf_SurfaceCustomSizingSizing, OneOf_SimmetrixMeshingElectromagneticsSizing, OneOf_SimmetrixMeshingFluidSizing
 {
     /// <summary>Schema name: AutomaticMeshSizingSimmetrix</summary>
     [JsonPropertyName("type")]

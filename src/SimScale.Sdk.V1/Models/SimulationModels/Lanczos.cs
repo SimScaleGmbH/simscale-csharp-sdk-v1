@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class Lanczos : OneOf_ModalSolverEigenSolver, OneOf_SolidNumericsEigenSolver
+public class Lanczos : OneOf_SolidNumericsEigenSolver, OneOf_ModalSolverEigenSolver
 {
     /// <summary>Schema name: Lanczos</summary>
     [JsonPropertyName("type")]

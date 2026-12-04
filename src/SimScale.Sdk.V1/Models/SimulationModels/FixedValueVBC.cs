@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class FixedValueVBC : OneOf_VelocityInletBCVelocity, OneOf_VelocityOutletBCVelocity, OneOf_CustomFluidBCVelocity
+public class FixedValueVBC : OneOf_VelocityOutletBCVelocity, OneOf_CustomFluidBCVelocity, OneOf_VelocityInletBCVelocity
 {
     /// <summary>Schema name: FixedValueVBC</summary>
     [JsonPropertyName("type")]

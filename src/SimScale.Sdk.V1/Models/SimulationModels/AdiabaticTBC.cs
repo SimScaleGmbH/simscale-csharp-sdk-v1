@@ -4,7 +4,7 @@ using SimScale.Sdk.V1.Models;
 
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
-public class AdiabaticTBC : OneOf_WallBCTemperature, OneOf_CustomFluidBCTemperature
+public class AdiabaticTBC : OneOf_CustomFluidBCTemperature, OneOf_WallBCTemperature
 {
     /// <summary>Schema name: AdiabaticTBC</summary>
     [JsonPropertyName("type")]

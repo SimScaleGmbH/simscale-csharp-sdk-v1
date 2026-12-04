@@ -5,7 +5,7 @@ using SimScale.Sdk.V1.Models;
 namespace SimScale.Sdk.V1.Models.SimulationModels;
 
 /// <summary>Connects parts through a virtual pin, so the pin itself is not modelled. Define one pin connector per pin.Assign the cylindrical hole faces of all parts the pin goes through:all faces on one common axis: no flat faces, no holes of another pineach face in one connector onlyBehavior: the parts turn about the pin axis but cannot tilt against each other. The virtual pin is rigid in bending and has no material or diameter. Set rotation and sliding under Kinematic behavior. Learn more</summary>
-public class PinConnector : OneOf_DynamicAnalysisConnectors, OneOf_FrequencyAnalysisConnectors, OneOf_StaticAnalysisConnectors, OneOf_HarmonicAnalysisConnectors
+public class PinConnector : OneOf_HarmonicAnalysisConnectors, OneOf_DynamicAnalysisConnectors, OneOf_FrequencyAnalysisConnectors, OneOf_StaticAnalysisConnectors
 {
     /// <summary>Connects parts through a virtual pin, so the pin itself is not modelled. Define one pin connector per pin.Assign the...</summary>
     [JsonPropertyName("type")]
